@@ -1,0 +1,9 @@
+{
+  "item.soulreaper.soul_reaper": "Soul Reaper",
+  "item.soulreaper.soul": "Soul",
+  "item.soulreaper.soul.of": "Soul of %s",
+  "itemGroup.soulreaper": "Soul Reaper",
+  "gui.soulreaper.soul_reaper": "Soul Reaper",
+  "tooltip.soulreaper.targets": "Instant-kill targets:",
+  "subtitles.soulreaper.kill": "Soul Reaper executes"
+}

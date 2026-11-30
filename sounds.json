@@ -1,0 +1,8 @@
+{
+  "kill": {
+    "subtitle": "subtitles.soulreaper.kill",
+    "sounds": [
+      "soulreaper:kill"
+    ]
+  }
+}

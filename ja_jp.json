@@ -1,0 +1,9 @@
+{
+  "item.soulreaper.soul_reaper": "魂喰いの剣",
+  "item.soulreaper.soul": "魂",
+  "item.soulreaper.soul.of": "%sの魂",
+  "itemGroup.soulreaper": "魂喰い",
+  "gui.soulreaper.soul_reaper": "魂喰いの剣",
+  "tooltip.soulreaper.targets": "即死対象:",
+  "subtitles.soulreaper.kill": "魂喰いが処刑する"
+}

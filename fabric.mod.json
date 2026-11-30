@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "soulreaper",
+  "version": "${version}",
+  "name": "Soul Reaper",
+  "description": "魂を収めた種類のMobを即死させる剣を追加するMOD",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.soulreaper.SoulReaperMod"],
+    "client": ["com.example.soulreaper.SoulReaperClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

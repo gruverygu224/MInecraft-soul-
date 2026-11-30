@@ -1,0 +1,28 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "soulreaper:item/soul_reaper"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [0, -90, -32],
+      "translation": [0, 5.9, -0.7],
+      "scale": [1.36, 1.36, 1.36]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [0, 90, 32],
+      "translation": [0, 5.9, -0.7],
+      "scale": [1.36, 1.36, 1.36]
+    },
+    "firstperson_righthand": {
+      "rotation": [0, -90, -62],
+      "translation": [1.13, 4.6, 0.93],
+      "scale": [1.02, 1.02, 1.02]
+    },
+    "firstperson_lefthand": {
+      "rotation": [0, 90, 62],
+      "translation": [1.13, 4.6, 0.93],
+      "scale": [1.02, 1.02, 1.02]
+    }
+  }
+}
